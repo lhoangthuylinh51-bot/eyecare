@@ -1,0 +1,8 @@
+node_modules/
+vendor/
+.env
+wp-config.php
+wp-content/uploads/
+wp-content/ai1wm-backups/
+*.wpress
+.DS_Storewp-content/ai1wm-backups/
